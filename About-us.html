@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+
+        }
+        .header {
+             display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: rgba(255, 255, 255, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin: 0%;
+}
+        .text{
+            font-weight: lighter;
+        }
+        .links{
+    font-weight: bold;
+    gap: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+        }
+        h1, h2{
+            color: #e67e22;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-top: 40px;
+        }
+         
+        section{
+         align-items: center;
+
+        }
+      .info{
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+       img{
+        display: flex;
+        /* justify-content: center;
+        align-items: center; */
+        width: 300px;
+        height: 250px;
+        border-radius: 50%;
+        transition: transform 0.4s ease; 
+
+      }
+       .hover {
+        display: flex;
+        justify-content:center ; 
+        align-items: center; 
+        text-align: center;
+        gap: 40px;                
+        margin-top: 20px;
+       }
+        .chefs:hover{
+        /* display:block; */
+        transform: scale(1.1);
+        }
+
+      .chefs {
+        /* margin-bottom: 50px; */
+        /* align-items: center;
+        justify-content: center; */
+        text-align: center;
+      }
+
+      .chef-Uyai:hover{
+        /* display:block; */
+        transform: scale(1.1);
+        }
+
+      .chef-Uyai {
+        /* margin-bottom: 50px; */
+        /* align-items: center;
+        justify-content: center; */
+        text-align: center;
+      }
+
+       .name {
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bolder;
+        margin-top:25px;
+        font-size: 20px;
+      } 
+/*       
+      .bio{
+        text-align: center;
+      } */
+         footer {
+            margin-top: 50px;
+            padding: 20px;
+            color: #ffffff;
+            background-color: black;
+            text-align: center;
+        }
+     @media (Max-width: 768px) {
+    .header{
+        display: block;
+        text-align: center;
+    }
+        /* .contact-wrapper {
+            flex-direction: column;
+        }
+         iframe {
+            height: 300px;
+        }  */
+    } 
+   
+    </style>
+</head>
+<body>
+  <header class="header">
+        <div class="text">BANKU SPOT</div>
+     <nav class="links">
+        <a href="Banku-spot.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="About-us.html">About Us</a>
+        <a href="./Reservations.html">Reservations</a>
+    </nav>
+  </header>
+    <section class="about">
+        <h1>About Us</h1>
+         <p class="info">
+            Banku spot Restaurant has been serving <br> nutrient dishes with fresh ingredients since 1906. <br>Our chefs bring passion,professionalism, creativity and love to every table.
+         </p>
+         <h2>Our Chefs</h2>
+        <div class="hover">
+            <div class="chefs">
+                <img src="imagess/Tunde.webp" class="png">
+                <p class="name">Chef Udofia</p>
+                <p class="bio"> Head Chef with 30 years of</p>
+                <p class="bio"> Culinary experience.</p>
+            </div>
+            <div class="chef-Uyai">
+                <img src="imagess/chioma.webp" class="png">
+                <p class="name">Chef Uyai</p>
+                <p class="bio">FuFu Chef specializing in Banku.</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+       <p> @2026 Bankuspot Restaurant. All rights reserved.</p>
+    </footer>
+</body>
+</html>

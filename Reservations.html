@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        .contact-form {
+          background-color: #ffffff;
+          box-shadow: 0 10px 15px rgba(red, green, blue, alpha);
+          font-family: Arial, sans-serif;
+        
+        }
+         h1,h2 {
+            text-align: center;
+            color: #e67e22;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: rgba(255, 255, 255, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+        
+        .text{
+            font-weight: lighter;
+        }
+        .links{
+    font-weight: bold;
+    gap: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+        }
+        .contact-wrapper{
+            align-items: center;
+        }
+        
+        input { 
+            width:60%;
+            padding: 12px; 
+            align-items: center;
+            justify-content: center;
+            border-radius: 6px;
+            border: 1px soldi #ccc;
+            outline: none;
+            margin-left: 10%;
+        }
+        textarea {
+            width: 50%;
+            padding: 12px;
+            border-radius: 6px;
+            margin-left: 10%;
+        }
+        .btn {
+            /* margin-top: 10px; */
+            padding: 6px;
+            background-color: #e67e22;
+            border: none;
+            margin-left: 10%;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    
+        .contact-form .btn:hover {
+            background: orangered;
+            /* box-shadow: #e67e22; */
+        }
+
+        .contact-form .btn:hover {
+    box-shadow: 0 0 20px rgba(230,126,34,0.6);
+    transform: scale(1.05);
+    transition: all 0.3s;
+}
+
+        input:focus {
+            border-color: #e67e22;
+        }
+        .add {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .map-container {
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+            width: 70%;
+            flex-wrap: wrap;
+            margin-left: 80px;
+        }
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            color: #ffffff;
+            background-color: black;
+            text-align: center;
+        }
+     @media (Max-width: 576px) {
+        /* .contact-wrapper {
+            flex-direction: column;
+        } */
+        .header{
+            display: block;
+         text-align: center;
+        }
+        iframe {
+            height: 300px;
+        }
+    } 
+    </style>
+</head>
+<body>
+<header class="header">
+  <div class="text">BANKU SPOT</div>
+  <nav class="links">
+         <a href="Banku-spot.html">Home</a>
+         <a href="menu.html">Menu</a>
+         <a href="./About-us.html">About Us</a>
+         <a href="Reservations.html">Reservations</a>
+  </nav>
+</header>
+    <section class="contact">
+         <h2>Reserve a Table</h2> <br>
+    <div class="contact-wrapper">
+        <form class="contact-form">
+            <input type="text" placeholder="Full Name" required><br><br>
+            <input type="text" placeholder="Email"><br><br>
+            <input type="Number" placeholder="Phone Number" required><br><br>
+            <input type="date" required> <br><br>
+            <input type="time" required><br><br>
+            <input type="number" placeholder="Number of Guests" required><br><br>
+            <textarea placeholder="Special Requests" rows="5"></textarea><br><br>
+            
+            <button class="btn" value="submit">
+                Reserve Now
+            </button>
+        </form>
+    </div>
+
+    <h1>Contact Us</h1>
+        <div class="add">
+            <p>304 Banku Street, Soup City, Uyo</p>
+      phone: +2026022821 / Email: info@Bankuspot.com
+      </div><br><br>
+        <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127184.1865425484!2d7.846982502797299!3d5.021378833368168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x105d57c1f8da6a51%3A0xe71e33ab2276d451!2sUyo%2C%20Akwa%20Ibom!5e0!3m2!1sen!2sng!4v1772095101198!5m2!1sen!2sng"
+         width="600" 
+         height="450" 
+         style="border:0;"
+          allowfullscreen=""
+           loading="lazy" 
+           ></iframe>
+        </div>
+        </section>
+        <footer>
+        <p> @ 2026 Bankuspot Restaurant. All rights reserved.</p>
+        </footer>
+</body>
+</html>

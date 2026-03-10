@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+     body{
+            margin: 0;
+            padding: 0;
+     }
+.header{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: rgba(255, 255, 255, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin: 0%;
+}
+
+.links{
+    font-weight: bold;
+    gap: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+    h2{
+        color: #e67e22;
+        text-align: center;
+    }
+
+.menu{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 10%;
+   }
+
+.Menu-card{
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    cursor: pointer;
+    background-color: #fff; 
+   }
+
+.Menu-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+    }
+
+.Menu-card:hover {
+    color: orangered;
+    background: lightsalmon;
+    transform: translateY(-10px)
+ }
+  
+.menu-card img {
+    transition: transform 0.5s ease;
+}
+
+.menu-card:hover img {
+    transform: scale(1.1);
+    
+}
+
+h3,p {
+    text-align: center;
+}
+.price {
+    margin-top: 0.5rem;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    }
+
+    footer {
+     margin-top: 50px;
+     padding: 20px;
+     color: #ffffff;
+     background-color: black;
+     text-align: center;
+        }
+
+        @media (max-width:576px){
+            .header{
+                display: block;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+     <header class="header">
+        <div class="text">BANKU SPOT</div>
+     <nav class="links">
+        <a href="Banku-spot.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="About-us.html">About Us</a>
+        <a href="./Reservations.html">Reservations</a>
+    </nav>
+  </header>
+  <section>
+  l,    <h2>Our Menu</h2>
+   <div class="menu">
+      <div class="Menu-card">
+        <img src="imagess/egusi.webp">
+          <h3>Egusi soup</h3>
+          <p>Fresh Melon soup with 2 wraps of Fufu.</p>
+          <div class="price">$20</div>
+      </div>
+      <div class="Menu-card">
+        <img src="imagess/goat-meat.webp">
+          <h3>Goat meat</h3>
+          <p>pepperish goat meat with spicy ingredients</p>
+           <div class="price">$25</div>
+      </div>
+      <div class="Menu-card">
+        <img src="imagess/garri-mix.jpg">
+          <h3> White Garri</h3>
+          <p>Fresh organic Garri with milk and groundnut.</p>
+          <div class="price">$15</div>
+      </div>
+      <div class="Menu-card">
+        <img src="imagess/akara-beans-cake.webp">
+         <h3>Beans Cake</h3>
+         <p>Class Nigeria akara with pap and condensed milk</p>
+         <div class="price">$18</div>
+      </div>
+   </div>
+   </section>
+   <footer>
+        <p> @ 2026 Bankuspot Restaurant. All rights reserved.</p>
+        </footer>
+</body>
+</html>
